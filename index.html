@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erotická Sportovní Liga</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js for future graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="font-sans text-gray-100 bg-gray-900 scroll-smooth">
+
+  <!-- NavBar -->
+  <header class="fixed w-full z-30 bg-gray-900/80 backdrop-blur">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <a href="#home" class="text-pink-500 font-bold">Liga 18+</a>
+      <ul class="hidden md:flex gap-6 text-sm">
+        <li><a href="#about"      class="hover:text-pink-400">O nás</a></li>
+        <li><a href="#disciplines" class="hover:text-pink-400">Disciplíny</a></li>
+        <li><a href="#players"    class="hover:text-pink-400">Hráčky</a></li>
+        <li><a href="#schedule"   class="hover:text-pink-400">Kalendář</a></li>
+        <li><a href="#results"    class="hover:text-pink-400">Výsledky & kurzy</a></li>
+        <li><a href="#stats"      class="hover:text-pink-400">Statistiky</a></li>
+        <li><a href="#gallery"    class="hover:text-pink-400">Galerie</a></li>
+        <li><a href="#faq"        class="hover:text-pink-400">FAQ</a></li>
+        <li><a href="#contact"    class="hover:text-pink-400">Kontakt</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden text-pink-500">
+        &#9776;
+      </button>
+    </nav>
+    <!-- mobile menu -->
+    <ul id="mobileMenu" class="md:hidden hidden flex-col gap-4 bg-gray-800 text-center py-4">
+      <li><a href="#about"      class="block py-2">O nás</a></li>
+      <li><a href="#disciplines" class="block py-2">Disciplíny</a></li>
+      <li><a href="#players"    class="block py-2">Hráčky</a></li>
+      <li><a href="#schedule"   class="block py-2">Kalendář</a></li>
+      <li><a href="#results"    class="block py-2">Výsledky & kurzy</a></li>
+      <li><a href="#stats"      class="block py-2">Statistiky</a></li>
+      <li><a href="#gallery"    class="block py-2">Galerie</a></li>
+      <li><a href="#faq"        class="block py-2">FAQ</a></li>
+      <li><a href="#contact"    class="block py-2">Kontakt</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="min-h-screen flex items-center justify-center bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=1920&amp;q=80');">
+    <div class="bg-gray-900/70 p-8 rounded text-center max-w-xl">
+      <h1 class="text-4xl font-bold mb-4">Erotická Sportovní Liga</h1>
+      <p class="mb-6">Extrémní zábava, sexy soutěž a live sázky – všechno na jednom místě.</p>
+      <div class="flex justify-center gap-4">
+        <a href="https://instagram.com" target="_blank" class="bg-pink-500 hover:bg-pink-600 px-6 py-3 rounded">Instagram</a>
+        <a href="https://onlyfans.com"  target="_blank" class="bg-white text-gray-900 hover:bg-gray-200 px-6 py-3 rounded">OnlyFans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-gray-800">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Kdo jsme</h2>
+      <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vehicula dictum mi, id viverra justo fermentum vel.</p>
+      <p>Suspendisse potenti. Sed at nunc id nisl varius porta vel non erat. Sed aliquet velit et nulla dictum, non porttitor diam egestas.</p>
+    </div>
+  </section>
+
+  <!-- Disciplines -->
+  <section id="disciplines" class="py-20 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-10 text-pink-400">Disciplíny</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <!-- Discipline card -->
+        <div class="bg-gray-800 p-4 rounded">
+          <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="" class="h-40 w-full object-cover rounded mb-4">
+          <h3 class="text-xl mb-2">Mechanický býk</h3>
+          <p class="text-sm">Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="bg-gray-800 p-4 rounded">
+          <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="" class="h-40 w-full object-cover rounded mb-4">
+          <h3 class="text-xl mb-2">Ruské kuželky</h3>
+          <p class="text-sm">Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="bg-gray-800 p-4 rounded">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="" class="h-40 w-full object-cover rounded mb-4">
+          <h3 class="text-xl mb-2">Gladiátoři</h3>
+          <p class="text-sm">Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+        <div class="bg-gray-800 p-4 rounded">
+          <img src="https://images.unsplash.com/photo-1550418290-a8d86ad674a2?auto=format&amp;fit=crop&amp;w=600&amp;q=60" alt="" class="h-40 w-full object-cover rounded mb-4">
+          <h3 class="text-xl mb-2">Air hockey</h3>
+          <p class="text-sm">Lorem ipsum dolor sit amet, consectetur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Players -->
+  <section id="players" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-10 text-pink-400">Hráčky</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Player -->
+        <div class="bg-gray-900 p-4 rounded">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&amp;fit=crop&amp;w=600&amp;q=60" class="w-full h-48 object-cover rounded mb-4" alt="">
+          <h3 class="text-lg mb-1">Ava Example</h3>
+          <p class="text-sm text-gray-400">Disciplíny: Mechanický býk, Kuželky</p>
+          <ul class="text-xs mt-2">
+            <li>Výška: 170 cm</li>
+            <li>Věk: 24</li>
+            <li>Win‑rate: 75 %</li>
+          </ul>
+        </div>
+
+        <!-- Duplicate player cards as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="py-20 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Kalendář zápasů</h2>
+      <div class="overflow-x-auto bg-gray-800 rounded">
+        <table class="min-w-full text-sm">
+          <thead class="bg-gray-700 text-gray-300">
+            <tr>
+              <th class="p-3 text-left">Datum</th>
+              <th class="p-3 text-left">Čas</th>
+              <th class="p-3 text-left">Disciplína</th>
+              <th class="p-3 text-left">Hráčky</th>
+              <th class="p-3 text-left">Místo / stream</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-700">
+              <td class="p-3">10. 9. 2025</td>
+              <td class="p-3">19:00</td>
+              <td class="p-3">Mechanický býk</td>
+              <td class="p-3">Ava ✕ Lana</td>
+              <td class="p-3"><a href="#" class="text-pink-400 underline">YouTube Live</a></td>
+            </tr>
+            <!-- More rows -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results & Odds -->
+  <section id="results" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Výsledky & kurzy</h2>
+      <div class="overflow-x-auto bg-gray-900 rounded">
+        <table class="min-w-full text-sm">
+          <thead class="bg-gray-700 text-gray-300">
+            <tr>
+              <th class="p-3 text-left">Zápas</th>
+              <th class="p-3 text-left">Výsledek</th>
+              <th class="p-3 text-left">Předzápasový kurz</th>
+              <th class="p-3 text-left">Live kurz</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-700">
+              <td class="p-3">Ava ✕ Lana</td>
+              <td class="p-3">2 : 1</td>
+              <td class="p-3">1.80 / 1.90</td>
+              <td class="p-3 text-green-400">—</td>
+            </tr>
+            <!-- More rows -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- League Stats -->
+  <section id="stats" class="py-20 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Statistiky ligy</h2>
+      <canvas id="leagueChart" class="w-full h-64"></canvas>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Galerie</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=60" class="rounded">
+        <img src="https://images.unsplash.com/photo-1550418290-a8d86ad674a2?auto=format&fit=crop&w=600&q=60" class="rounded">
+        <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=600&q=60" class="rounded">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">FAQ & pravidla sázek</h2>
+      <div class="mb-4">
+        <h3 class="font-semibold">Jak mohu sledovat zápasy?</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <div class="mb-4">
+        <h3 class="font-semibold">Jak fungují sázky?</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+      <!-- add more questions -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-800">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-semibold mb-6 text-pink-400">Kontakt & partneři</h2>
+      <p class="mb-4">📧 <a href="mailto:info@example.com" class="underline">info@example.com</a></p>
+      <div class="flex justify-center gap-6 mb-6">
+        <a href="https://instagram.com" target="_blank" class="hover:text-pink-400">Instagram</a>
+        <a href="https://onlyfans.com"  target="_blank" class="hover:text-pink-400">OnlyFans</a>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4 opacity-60">
+        <!-- partner logos (placeholder) -->
+        <img src="https://via.placeholder.com/120x50?text=Brand+1" alt="">
+        <img src="https://via.placeholder.com/120x50?text=Brand+2" alt="">
+        <img src="https://via.placeholder.com/120x50?text=Brand+3" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="text-center py-6 bg-gray-900 text-gray-500 text-xs">
+    © 2025 Erotická sportovní liga – Všechna práva vyhrazena.
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
